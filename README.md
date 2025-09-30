@@ -64,10 +64,10 @@ http://localhost:4000/api
 
 | Method | Endpoint | Description | Request Body |
 |--------|----------|-------------|--------------|
-| GET | `/api/books` | Get all books | None |
-| POST | `/api/books` | Create a new book | `{"title": "Book Title", "author": "Author Name"}` |
-| PUT | `/api/books/:id` | Update a book by ID | `{"title": "Updated Title", "author": "Updated Author"}` |
-| DELETE | `/api/books/:id` | Delete a book by ID | None |
+| GET | `/` | Get all books | None |
+| POST | `/createBook` | Create a new book | `{"title": "Book Title", "author": "Author Name"}` |
+| PUT | `/updateBook/:id` | Update a book by ID | `{"title": "Updated Title", "author": "Updated Author"}` |
+| DELETE | `/deleteBook/:id` | Delete a book by ID | None |
 
 ### Sample Data Structure
 
@@ -83,26 +83,26 @@ http://localhost:4000/api
 
 ### 1. Get All Books
 ```bash
-curl http://localhost:4000/api/books
+curl http://localhost:4000/
 ```
 
 ### 2. Create a New Book
 ```bash
-curl -X POST http://localhost:4000/api/books \
+curl -X POST http://localhost:4000/createBook \
   -H "Content-Type: application/json" \
   -d '{"title": "The Great Gatsby", "author": "F. Scott Fitzgerald"}'
 ```
 
 ### 3. Update a Book
 ```bash
-curl -X PUT http://localhost:4000/api/books/1 \
+curl -X PUT http://localhost:4000/updateBook/1 \
   -H "Content-Type: application/json" \
   -d '{"title": "Updated Title", "author": "Updated Author"}'
 ```
 
 ### 4. Delete a Book
 ```bash
-curl -X DELETE http://localhost:4000/api/books/1
+curl -X DELETE http://localhost:4000/deleteBook/1
 ```
 
 ## Response Format
@@ -168,7 +168,7 @@ This project is open source and available under the [MIT License](LICENSE).
 ## Author
 
 **Aaditya Ajit Gaikwad**
-- GitHub: [@your-github-username](https://github.com/your-github-username)
+- GitHub: [@aadityagaikwad](https://github.com/aadityagaikwad)
 
 ---
 
